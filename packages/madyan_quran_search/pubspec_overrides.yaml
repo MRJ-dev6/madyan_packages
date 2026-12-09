@@ -1,7 +1,0 @@
-# Local development only: the two dependencies live in this repo. Publishing
-# uses the hosted versions in pubspec.yaml, so publish those two first.
-dependency_overrides:
-  madyan_arabic_normalize:
-    path: ../madyan_arabic_normalize
-  madyan_quran_structure:
-    path: ../madyan_quran_structure
