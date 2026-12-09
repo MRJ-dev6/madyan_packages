@@ -1,0 +1,35 @@
+name: madyan_qf_client
+description: >-
+  A Quran Foundation content client: tafsir and translation lookups over a
+  proxy with a direct-API fallback, a 24-hour cache that never outlives six
+  days, and plain-text cleanup of the returned markup.
+version: 0.1.0
+repository: https://github.com/MRJ-dev6/madyan_packages/tree/main/packages/madyan_qf_client
+issue_tracker: https://github.com/MRJ-dev6/madyan_packages/issues
+
+topics:
+ - quran
+ - tafsir
+ - http
+ - cache
+platforms:
+ android:
+ ios:
+ linux:
+ macos:
+ web:
+ windows:
+environment:
+  sdk: ^3.4.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  http: ^1.2.0
+  shared_preferences: ^2.3.0
+
+dev_dependencies:
+  lints: ^6.0.0
+  flutter_test:
+    sdk: flutter

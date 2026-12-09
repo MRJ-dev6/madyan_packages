@@ -1,0 +1,34 @@
+name: madyan_status_banner
+description: >-
+  A status banner that stays up for a few seconds, then folds into a small icon
+  chip, reopens on tap, and dismisses itself. Themeable and free of any
+  connectivity dependency, so it fits any state source.
+version: 0.1.0
+repository: https://github.com/MRJ-dev6/madyan_packages/tree/main/packages/madyan_status_banner
+issue_tracker: https://github.com/MRJ-dev6/madyan_packages/issues
+
+topics:
+ - flutter
+ - ui
+ - widget
+ - banner
+platforms:
+ android:
+ ios:
+ linux:
+ macos:
+ web:
+ windows:
+environment:
+  sdk: ^3.4.0
+  flutter: ">=3.24.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0

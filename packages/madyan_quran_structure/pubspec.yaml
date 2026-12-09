@@ -1,0 +1,19 @@
+name: madyan_quran_structure
+description: >-
+  The Quran's structure in Dart: 114 surahs with ayah counts and revelation
+  place, the 30 juz, absolute ayah numbering, and the juz, hizb quarter and
+  page a Madinah-mushaf ayah falls in.
+version: 0.1.0
+repository: https://github.com/MRJ-dev6/madyan_packages/tree/main/packages/madyan_quran_structure
+issue_tracker: https://github.com/MRJ-dev6/madyan_packages/issues
+
+topics:
+ - quran
+ - islamic
+ - data
+environment:
+  sdk: ^3.4.0
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.0

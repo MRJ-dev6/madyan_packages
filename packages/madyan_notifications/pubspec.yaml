@@ -1,0 +1,35 @@
+name: madyan_notifications
+description: >-
+  An in-app notification centre for Flutter: unread badge, read state, a list
+  screen, and a Supabase REST source that keeps per-user rows small with a
+  claim-on-open step.
+version: 0.1.0
+repository: https://github.com/MRJ-dev6/madyan_packages/tree/main/packages/madyan_notifications
+issue_tracker: https://github.com/MRJ-dev6/madyan_packages/issues
+
+topics:
+ - flutter
+ - notifications
+ - supabase
+ - ui
+platforms:
+ android:
+ ios:
+ linux:
+ macos:
+ web:
+ windows:
+environment:
+  sdk: ^3.4.0
+  flutter: ">=3.24.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  http: ^1.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
