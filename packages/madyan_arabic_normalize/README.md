@@ -23,6 +23,25 @@ text, which is what a search page needs in order to highlight.
 Displayed text is never modified. This package only builds keys and finds
 offsets.
 
+## Digits and dates
+
+```dart
+toArabicDigits(2026);            // ٢٠٢٦
+toArabicDigitsIn('14:05');       // ١٤:٠٥
+toWesternDigits('٦٠٤');          // 604  (Arabic-Indic and Persian both)
+```
+
+```dart
+await initArabicDates();         // once, before the first date format
+timeArabic(779);                 // ١٢:٥٩ م
+gregorianArabic(DateTime.now()); // ٩ ديسمبر ٢٠٢٦م
+weekdayArabic(DateTime.now());   // الأربعاء
+```
+
+`intl` owns the Arabic month and weekday names, so an app stops keeping its own
+tables. `initArabicDates()` must run once before the first formatting call,
+otherwise `intl` throws.
+
 ## Use
 
 ```dart

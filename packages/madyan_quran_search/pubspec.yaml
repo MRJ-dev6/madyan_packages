@@ -3,7 +3,7 @@ description: >-
   Arabic-aware search scoring for Quran and Islamic text: word and phrase
   relevance after diacritic folding, proclitic handling, strict mode for
   modern spelling, snippet offsets, and forgiving surah-name matching.
-version: 0.1.0
+version: 0.1.1
 repository: https://github.com/MRJ-dev6/madyan_packages/tree/main/packages/madyan_quran_search
 issue_tracker: https://github.com/MRJ-dev6/madyan_packages/issues
 
@@ -16,7 +16,7 @@ environment:
   sdk: ^3.4.0
 
 dependencies:
-  madyan_arabic_normalize: ^0.1.0
+  madyan_arabic_normalize: '>=0.1.0 <0.3.0'
   madyan_quran_structure: ^0.1.0
 
 dev_dependencies:

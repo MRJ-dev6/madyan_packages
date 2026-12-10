@@ -1,3 +1,6 @@
+// ignore_for_file: avoid_print
+// A console example: printing the result is the whole point.
+
 import 'package:madyan_arabic_normalize/madyan_arabic_normalize.dart';
 
 void main() {
@@ -8,4 +11,5 @@ void main() {
     print('match: ${ayah.substring(from, to)}');
   }
   print(parseAyahRef('٢:٢٥٥'));
+  print(toArabicDigitsIn('14:05'));
 }

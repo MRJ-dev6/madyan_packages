@@ -1,0 +1,29 @@
+name: madyan_theme_reveal
+description: >-
+  Circular theme switch: the new theme opens as a circle growing from the
+  control the user touched. The screen is captured once and painted over, so
+  scroll offsets, reader position and open dialogs survive the switch.
+version: 0.1.0
+repository: https://github.com/MRJ-dev6/madyan_packages/tree/main/packages/madyan_theme_reveal
+issue_tracker: https://github.com/MRJ-dev6/madyan_packages/issues
+
+topics:
+ - flutter
+ - theme
+ - animation
+ - material-design
+
+
+environment:
+  sdk: ^3.5.0
+  flutter: ">=3.24.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0

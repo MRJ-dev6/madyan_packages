@@ -1,9 +1,9 @@
 name: madyan_arabic_normalize
 description: >-
-  Builds a comparison key for Arabic text: strips tashkeel and Quranic marks,
-  folds alef, ya and ta-marbuta variants, and maps a match back to the untouched
-  original so a search page can highlight it.
-version: 0.1.0
+  Arabic text as a search key (tashkeel stripped, alef/ya/ta-marbuta folded,
+  matches mapped back to the original for highlighting), plus Arabic-Indic
+  digits both ways and intl-based Arabic dates and times.
+version: 0.2.0
 repository: https://github.com/MRJ-dev6/madyan_packages/tree/main/packages/madyan_arabic_normalize
 issue_tracker: https://github.com/MRJ-dev6/madyan_packages/issues
 
@@ -12,9 +12,14 @@ topics:
  - text
  - search
  - unicode
+ - intl
+
 environment:
   sdk: ^3.4.0
 
+dependencies:
+  intl: ^0.20.3
+
 dev_dependencies:
-  lints: ^6.0.0
+  flutter_lints: ^6.0.0
   test: ^1.25.0

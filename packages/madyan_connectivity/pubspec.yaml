@@ -1,0 +1,32 @@
+name: madyan_connectivity
+description: >-
+  Honest online/offline state for a Flutter app: a real request to your own
+  host decides, route changes only wake it up, and the plugin failure that
+  Linux throws at startup is contained.
+version: 0.1.0
+repository: https://github.com/MRJ-dev6/madyan_packages/tree/main/packages/madyan_connectivity
+issue_tracker: https://github.com/MRJ-dev6/madyan_packages/issues
+
+topics:
+ - connectivity
+ - network
+ - flutter
+ - bloc
+
+
+environment:
+  sdk: ^3.5.0
+  flutter: ">=3.24.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  connectivity_plus: ^7.3.2
+  internet_connection_checker_plus: ^3.1.3
+  flutter_bloc: ^9.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
